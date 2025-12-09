@@ -1,0 +1,91 @@
+/* General Page Styles */
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f4f6;
+    padding: 20px;
+    margin: 0;
+}
+
+/* Main Title */
+h1 {
+    text-align: center;
+    color: #333;
+}
+
+/* Form Section */
+#add-movie-form {
+    background: #fff;
+    padding: 20px;
+    width: 350px;
+    margin: 20px auto;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+#add-movie-form input {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+#add-movie-form button {
+    width: 100%;
+    padding: 10px;
+    background: #4f46e5;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+#add-movie-form button:hover {
+    background: #4338ca;
+}
+
+/* Search Bar */
+#search-input {
+    width: 350px;
+    display: block;
+    margin: 20px auto;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #bbb;
+}
+
+/* Movie List */
+#movie-list {
+    width: 80%;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.movie-item {
+    background: white;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.movie-details {
+    font-size: 16px;
+}
+
+.delete-btn {
+    background: #e11d48;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.delete-btn:hover {
+    background: #be123c;
+}
